@@ -27,4 +27,4 @@ and "reach an agreement" closes the joke.
 `main.py` (stdlib only) writes the excuse to `$MAKEFUN_OUTPUT_DIR/entry.txt`,
 then reads the file back and asserts the contents are byte-identical to what
 was written. The gate requires UTF-8 text of 1–200 characters, not only
-whitespace; this excuse is 116 characters.
+whitespace; this excuse is 111 characters.
